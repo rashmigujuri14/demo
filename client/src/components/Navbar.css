@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #5fa5f0;
+  color: white;
+}
+
+.navbar .links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.navbar .links button {
+  background-color: #dc3545;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar .links button:hover {
+  background-color: #c82333;
+}
+
+.navbar .links a:hover {
+  text-decoration: underline;
+}
